@@ -1,0 +1,27 @@
+{
+    "schema_name": "nexusdata_transaction",
+    "schema_version": "1.0.0",
+    "fields": [
+        {"name": "event_id", "type": "string", "nullable": false},
+        {"name": "invoice_id", "type": "string", "nullable": false},
+        {"name": "product_id", "type": "string", "nullable": false},
+        {"name": "description", "type": "string", "nullable": true},
+        {"name": "quantity", "type": "integer", "nullable": false},
+        {"name": "unit_price", "type": "decimal", "nullable": false},
+        {"name": "customer_id", "type": "string", "nullable": true},
+        {"name": "country", "type": "string", "nullable": false},
+        {"name": "transaction_time", "type": "timestamp", "nullable": false},
+        {"name": "ingestion_time", "type": "timestamp", "nullable": false},
+        {"name": "event_type", "type": "string", "nullable": false},
+        {"name": "source", "type": "string", "nullable": false},
+        {"name": "source_sheet", "type": "string", "nullable": false},
+        {"name": "source_row", "type": "integer", "nullable": false},
+        {"name": "schema_version", "type": "string", "nullable": false}
+    ],
+    "allowed_event_types": [
+        "SALE",
+        "CANCELLATION",
+        "RETURN",
+        "OTHER"
+    ]
+}

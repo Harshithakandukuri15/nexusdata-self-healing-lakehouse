@@ -67,3 +67,68 @@ Results and performance benchmarks will be published as development progresses.
 Personal engineering portfolio project developed as part of my
 learning journey in Data Engineering and Artificial Intelligence
 at ESILV Paris, France.
+
+## Implementation Progress
+
+| Phase | Status |
+|---|---|
+| Phase 1 - Project setup | Completed |
+| Phase 2 - Dataset engineering | Completed |
+| Phase 3 - Batch and real-time ingestion | Upcoming |
+| Phase 4 - Distributed processing | Planned |
+| Phase 5 - Lakehouse architecture | Planned |
+| Phase 6 - Data quality and anomaly detection | Planned |
+| Phase 7 - Self-healing and recovery | Planned |
+| Phase 8 - Cloud deployment | Planned |
+| Phase 9 - Monitoring and benchmarking | Planned |
+| Phase 10 - Final demonstration | Planned |
+
+## Verified Engineering Results
+
+| Metric | Result |
+|---|---:|
+| Historical records profiled | 1,067,371 |
+| Unique invoices | 53,628 |
+| Unique product codes | 5,305 |
+| Unique customers | 5,942 |
+| Countries represented | 43 |
+| Structured events generated | 10,000 |
+| Controlled faulty events | 600 |
+| Fault categories | 6 |
+| Automated tests passed | 20/20 |
+| Test execution time | 2.59 seconds |
+
+## Current Architecture
+
+```mermaid
+flowchart TD
+    A[UCI Online Retail II Dataset] --> B[Dataset Inspection]
+    B --> C[Full Dataset Profiling]
+    C --> D[Transaction Event Generator]
+    S[Transaction Schema v1.0.0] --> D
+    D --> E[Original JSONL Events]
+    E --> F[Controlled Fault Injection]
+    F --> G[Fault-Injected JSONL Events]
+    F --> H[Fault Manifest]
+    E --> I[Automated Testing]
+    G --> I
+    H --> I
+    I --> J[Apache Kafka - Planned]
+
+
+```
+
+## Technical Documentation
+
+[Phase 2 - Dataset Engineering](docs/phase_02_dataset_engineering.md)
+
+## Testing
+
+Run unit tests:
+
+    python -m pytest -m "not integration" -v
+
+Run all tests after generating the required local datasets:
+
+    python -m pytest -v
+
