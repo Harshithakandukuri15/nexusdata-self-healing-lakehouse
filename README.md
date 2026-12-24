@@ -185,3 +185,19 @@ The distributed processing layer implements:
 See the [Phase 4 technical documentation](docs/phase_04_spark_processing.md)
 for measured results, architecture and engineering limitations.
 
+
+## Phase 5 - Delta Lakehouse
+
+The transactional lakehouse includes:
+
+- Bronze Delta tables preserving raw events and Kafka lineage
+- Silver Delta tables with validated and deduplicated events
+- Quarantine Delta tables for rejected and duplicate records
+- Seven Gold business analytics tables
+- Delta transaction logs and time travel
+- Schema enforcement and incremental MERGE verification
+- End-to-end record conservation and payload reconciliation
+
+See the [Phase 5 technical documentation](docs/phase_05_delta_lakehouse.md)
+for measured results, architecture and engineering limitations.
+
