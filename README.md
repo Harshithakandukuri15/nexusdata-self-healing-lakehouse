@@ -274,3 +274,22 @@ are available under `infrastructure/databricks/`.
 See [Phase 8 Documentation](docs/phase_08_cloud_deployment.md)
 for architecture, deployment instructions, evaluation
 results and implementation limitations.
+
+## Phase 9 - Monitoring Dashboard and Performance Benchmarking
+
+NexusData includes an interactive Streamlit control center
+with eight monitoring and analytics pages.
+
+Features include business KPIs, data quality analysis,
+ML anomaly evaluation, controlled recovery visualization,
+Databricks workflow monitoring and measured component
+performance benchmarks.
+
+Run locally:
+
+```powershell
+python -m streamlit run dashboard/app.py
+```
+
+See [Phase 9 Documentation](docs/phase_09_monitoring_dashboard.md)
+for implementation details and limitations.
