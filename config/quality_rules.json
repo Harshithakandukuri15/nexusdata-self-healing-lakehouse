@@ -1,0 +1,46 @@
+{
+    "engine_version": "1.0.0",
+    "expected_schema_version": "1.0.0",
+    "required_fields": [
+        "event_id",
+        "invoice_id",
+        "product_id",
+        "quantity",
+        "unit_price",
+        "country",
+        "transaction_time",
+        "ingestion_time",
+        "event_type",
+        "source",
+        "source_sheet",
+        "source_row",
+        "schema_version"
+    ],
+    "optional_fields": [
+        "description",
+        "customer_id"
+    ],
+    "allowed_event_types": [
+        "SALE",
+        "CANCELLATION",
+        "RETURN",
+        "OTHER"
+    ],
+    "quality_thresholds": {
+        "healthy": 98,
+        "warning": 90
+    },
+    "quality_weights": {
+        "validity": 0.4,
+        "uniqueness": 0.3,
+        "completeness": 0.2,
+        "schema_conformity": 0.1
+    },
+    "anomaly_detection": {
+        "random_state": 42,
+        "contamination": 0.03,
+        "n_estimators": 150,
+        "modified_z_threshold": 3.5,
+        "training_fraction": 0.7
+    }
+}

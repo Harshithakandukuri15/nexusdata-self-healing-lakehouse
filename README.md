@@ -201,3 +201,23 @@ The transactional lakehouse includes:
 See the [Phase 5 technical documentation](docs/phase_05_delta_lakehouse.md)
 for measured results, architecture and engineering limitations.
 
+
+## Phase 6 - Intelligent Data Quality
+
+The quality intelligence layer implements:
+
+- Configurable data quality validation rules
+- Required-field and schema conformity checks
+- Deterministic duplicate detection
+- Weighted data quality scoring
+- Statistical anomaly detection using modified Z-scores
+- Isolation Forest machine learning
+- Chronological training and holdout evaluation
+- Synthetic anomaly benchmarking
+- Evidence-based incident generation
+- Recommended recovery actions
+- Automated regression testing
+
+See the [Phase 6 technical documentation](docs/phase_06_quality_intelligence.md)
+for measured results, architecture and limitations.
+
