@@ -221,3 +221,27 @@ The quality intelligence layer implements:
 See the [Phase 6 technical documentation](docs/phase_06_quality_intelligence.md)
 for measured results, architecture and limitations.
 
+
+## Phase 7 - Self-Healing and Automated Recovery
+
+The recovery engine implements:
+
+- Configurable recovery policies
+- Trusted-source data restoration
+- Canonical transaction identity recovery
+- Exact duplicate suppression
+- Safe handling of unresolved faults
+- Transactional Delta MERGE replay
+- Controlled missing-record failure simulation
+- Idempotent recovery verification
+- Historical version access and rollback
+- Incident lifecycle management
+- Recovery auditing and performance benchmarking
+- Automated regression testing
+
+Recovery is demonstrated in an isolated Delta sandbox,
+without modifying the original lakehouse tables.
+
+See the [Phase 7 technical documentation](docs/phase_07_self_healing.md)
+for measured results, architecture and limitations.
+

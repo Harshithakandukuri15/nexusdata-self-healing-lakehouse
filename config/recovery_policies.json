@@ -1,0 +1,39 @@
+{
+    "engine_version": "1.0.0",
+    "trusted_source": "data/raw/transaction_events.jsonl",
+    "automatic_recovery_enabled": true,
+    "maximum_recovery_attempts": 1,
+    "require_trusted_source_match": true,
+    "require_unchanged_fields_match": true,
+    "allow_unknown_fault_recovery": false,
+    "allow_ml_anomaly_auto_repair": false,
+    "policies": {
+        "MISSING_INVOICE_ID": {
+            "action": "RESTORE_FIELD",
+            "field": "invoice_id"
+        },
+        "INVALID_QUANTITY": {
+            "action": "RESTORE_FIELD",
+            "field": "quantity"
+        },
+        "INVALID_PRICE": {
+            "action": "RESTORE_FIELD",
+            "field": "unit_price"
+        },
+        "INVALID_TIMESTAMP": {
+            "action": "RESTORE_FIELD",
+            "field": "transaction_time"
+        },
+        "SCHEMA_MISMATCH": {
+            "action": "RESTORE_FIELD",
+            "field": "schema_version"
+        },
+        "DUPLICATE_EVENT": {
+            "action": "SUPPRESS_DUPLICATE"
+        }
+    },
+    "failure_simulation": {
+        "records_to_remove": 100,
+        "random_state": 42
+    }
+}
