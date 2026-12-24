@@ -1,0 +1,13 @@
+﻿bundle:
+  name: nexusdata-cloud
+
+include:
+  - resources/*.yml
+
+variables:
+  notebook_root:
+    description: Workspace directory containing NexusData notebooks
+
+targets:
+  dev:
+    default: true

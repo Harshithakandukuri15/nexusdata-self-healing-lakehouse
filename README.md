@@ -245,3 +245,32 @@ without modifying the original lakehouse tables.
 See the [Phase 7 technical documentation](docs/phase_07_self_healing.md)
 for measured results, architecture and limitations.
 
+
+## Phase 8 - Cloud Deployment and Automation
+
+NexusData is deployed to Databricks serverless compute
+using Unity Catalog, PySpark and Delta Lake.
+
+| Cloud Metric | Verified Interactive Result |
+|---|---:|
+| Processed records | 10,600 |
+| Clean transactions | 10,000 |
+| Quarantined records | 600 |
+| Integrity checks | 13/13 |
+| Cloud quality score | 97.17% |
+| Synthetic anomaly recall | 100% |
+| Corrupted records repaired | 500 |
+| Duplicate events suppressed | 100 |
+| Unresolved events | 0 |
+| Controlled recovery time | 3.55 seconds |
+| Recovery throughput | 28.19 records/sec |
+
+The three-task automated Databricks workflow has
+completed successfully.
+
+Deployment configuration and exported cloud notebooks
+are available under `infrastructure/databricks/`.
+
+See [Phase 8 Documentation](docs/phase_08_cloud_deployment.md)
+for architecture, deployment instructions, evaluation
+results and implementation limitations.

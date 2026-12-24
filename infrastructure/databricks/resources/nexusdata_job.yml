@@ -1,0 +1,32 @@
+resources:
+  jobs:
+    nexusdata_pipeline:
+      name: NexusData-Cloud-Automated-Pipeline
+      max_concurrent_runs: 1
+      timeout_seconds: 1800
+
+      tasks:
+        - task_key: Lakehouse_Processing
+          timeout_seconds: 600
+          max_retries: 1
+          notebook_task:
+            notebook_path: ${var.notebook_root}/02_NexusData_Cloud_Lakehouse
+            source: WORKSPACE
+
+        - task_key: Gold_Analytics_Verification
+          depends_on:
+            - task_key: Lakehouse_Processing
+          timeout_seconds: 600
+          max_retries: 1
+          notebook_task:
+            notebook_path: ${var.notebook_root}/03_NexusData_Gold_Verification
+            source: WORKSPACE
+
+        - task_key: Intelligent_Self_Healing
+          depends_on:
+            - task_key: Gold_Analytics_Verification
+          timeout_seconds: 600
+          max_retries: 0
+          notebook_task:
+            notebook_path: ${var.notebook_root}/04_NexusData_Cloud_Self_Healing
+            source: WORKSPACE
