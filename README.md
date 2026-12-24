@@ -132,3 +132,40 @@ Run all tests after generating the required local datasets:
 
     python -m pytest -v
 
+
+## Phase 3 - Real-Time Kafka Ingestion
+
+Status: Implemented and benchmarked locally.
+
+NexusData now includes a containerized Apache Kafka
+environment, Python producers and consumers, delivery
+tracking, partition monitoring and automated data
+reconciliation.
+
+### Verified Engineering Results
+
+| Metric | Result |
+|---|---:|
+| Dataset records profiled | 1,067,371 |
+| Transaction events generated | 10,000 |
+| Controlled faulty events | 600 |
+| Kafka events delivered | 10,600 |
+| Producer throughput | 2,029.68 events/sec |
+| Delivery success rate | 100% |
+| Payload integrity | 100% |
+| Missing Kafka offsets | 0 |
+| Integrity checks | 10/10 passed |
+| CI-compatible tests | 27 passed |
+
+### Technical Documentation
+
+[Phase 3 - Kafka Ingestion](docs/phase_03_kafka_ingestion.md)
+
+### Upcoming Development
+
+- PySpark distributed data processing
+- Bronze, Silver and Gold lakehouse architecture
+- Automated data quality and anomaly detection
+- Self-healing and controlled failure recovery
+- Cloud deployment and monitoring
+

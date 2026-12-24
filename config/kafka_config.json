@@ -1,0 +1,17 @@
+{
+    "bootstrap_servers":  "localhost:9092",
+    "transaction_topic":  "nexusdata.transactions",
+    "partitions":  3,
+    "replication_factor":  1,
+    "producer":  {
+                     "acks":  "all",
+                     "enable.idempotence":  true,
+                     "compression.type":  "lz4",
+                     "linger.ms":  10
+                 },
+    "consumer":  {
+                     "group.id":  "nexusdata-ingestion",
+                     "auto.offset.reset":  "earliest",
+                     "enable.auto.commit":  false
+                 }
+}
