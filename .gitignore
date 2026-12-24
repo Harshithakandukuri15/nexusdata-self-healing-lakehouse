@@ -1,0 +1,52 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*.pem
+*.key
+
+# Generated datasets
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Logs and generated outputs
+logs/**
+!logs/.gitkeep
+outputs/**
+!outputs/.gitkeep
+
+# Spark and lakehouse runtime files
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
