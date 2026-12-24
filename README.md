@@ -169,3 +169,19 @@ reconciliation.
 - Self-healing and controlled failure recovery
 - Cloud deployment and monitoring
 
+
+## Phase 4 - PySpark Processing
+
+The distributed processing layer implements:
+
+- Explicit transaction schemas and safe type conversion
+- Distributed data profiling
+- Invalid record detection and deduplication
+- Seven Spark SQL business analytics queries
+- Four local Spark benchmark configurations
+- Direct Kafka Structured Streaming
+- Parquet persistence and checkpoint restart verification
+
+See the [Phase 4 technical documentation](docs/phase_04_spark_processing.md)
+for measured results, architecture and engineering limitations.
+
