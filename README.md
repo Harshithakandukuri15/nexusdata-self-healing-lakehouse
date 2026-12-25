@@ -1,5 +1,79 @@
 # NexusData
 
+
+## NexusData v2.0.0 - Intelligence Platform
+
+A modern React and TypeScript intelligence workspace
+powered by FastAPI and the original self-healing lakehouse.
+
+### Dashboard modules
+
+| Module | Capability |
+|---|---|
+| Operations Overview | Pipeline health and operational KPIs |
+| Business Intelligence | Revenue and product analytics |
+| Data Quality | Quality scoring and validation |
+| AI Intelligence | Machine learning anomaly exploration |
+| Self-Healing | Historical recovery replay |
+| Cloud Operations | Databricks execution snapshots |
+| Performance Lab | Local component benchmarks |
+| System Reports | Evidence inspection and JSON exports |
+
+### Verified engineering results
+
+| Test suite | Passed |
+|---|---:|
+| Original non-integration pipeline | 113 |
+| FastAPI backend | 18 |
+| Playwright browser tests | 12 |
+| Total | 143 |
+
+34 external integration tests were deselected.
+
+### Frontend technology
+
+React 19, TypeScript, FastAPI, Vite, Recharts,
+Lucide icons and Playwright.
+
+Features include responsive layouts, dark and light
+themes, interactive filtering and lazy-loaded modules.
+
+### Start NexusData v2
+
+With the original project environment and reports available,
+execute these commands in Windows PowerShell:
+
+    .\.venv\Scripts\Activate.ps1
+    python -m pip install -r requirements.txt
+    cd frontend
+    npm.cmd ci
+    cd ..
+    .\scripts\start_nexusdata_v2.ps1
+
+Dashboard: http://127.0.0.1:5173
+
+API documentation: http://127.0.0.1:8000/docs
+
+### Technical documentation
+
+- [FastAPI backend](docs/phase_11_fastapi_backend.md)
+- [React frontend](docs/phase_12_react_frontend.md)
+- [Dashboard modules](docs/phase_13_dashboard_modules.md)
+- [Integration testing](docs/phase_14_integration_testing.md)
+- [Version 2 release notes](docs/release_v2.md)
+
+### Evaluation scope
+
+Cloud execution snapshots are historical.
+Recovery playback is read-only.
+Performance benchmarks describe local components.
+Local data and execution reports are excluded from Git.
+Production authentication and deployment are future work.
+
+The original Streamlit application remains available.
+
+
+
 ### Self-Healing Cloud Lakehouse & Real-Time Data Intelligence Platform
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
