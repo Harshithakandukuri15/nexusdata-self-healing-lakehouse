@@ -1,183 +1,164 @@
 # NexusData
 
+### Self-Healing Cloud Lakehouse & Intelligent Data Reliability Platform
 
-## NexusData v2.0.0 - Intelligence Platform
-
-A modern React and TypeScript intelligence workspace
-powered by FastAPI and the original self-healing lakehouse.
-
-### Dashboard modules
-
-| Module | Capability |
-|---|---|
-| Operations Overview | Pipeline health and operational KPIs |
-| Business Intelligence | Revenue and product analytics |
-| Data Quality | Quality scoring and validation |
-| AI Intelligence | Machine learning anomaly exploration |
-| Self-Healing | Historical recovery replay |
-| Cloud Operations | Databricks execution snapshots |
-| Performance Lab | Local component benchmarks |
-| System Reports | Evidence inspection and JSON exports |
-
-### Verified engineering results
-
-| Test suite | Passed |
-|---|---:|
-| Original non-integration pipeline | 113 |
-| FastAPI backend | 18 |
-| Playwright browser tests | 12 |
-| Total | 143 |
-
-34 external integration tests were deselected.
-
-### Frontend technology
-
-React 19, TypeScript, FastAPI, Vite, Recharts,
-Lucide icons and Playwright.
-
-Features include responsive layouts, dark and light
-themes, interactive filtering and lazy-loaded modules.
-
-### Start NexusData v2
-
-With the original project environment and reports available,
-execute these commands in Windows PowerShell:
-
-    .\.venv\Scripts\Activate.ps1
-    python -m pip install -r requirements.txt
-    cd frontend
-    npm.cmd ci
-    cd ..
-    .\scripts\start_nexusdata_v2.ps1
-
-Dashboard: http://127.0.0.1:5173
-
-API documentation: http://127.0.0.1:8000/docs
-
-### Technical documentation
-
-- [FastAPI backend](docs/phase_11_fastapi_backend.md)
-- [React frontend](docs/phase_12_react_frontend.md)
-- [Dashboard modules](docs/phase_13_dashboard_modules.md)
-- [Integration testing](docs/phase_14_integration_testing.md)
-- [Version 2 release notes](docs/release_v2.md)
-
-### Evaluation scope
-
-Cloud execution snapshots are historical.
-Recovery playback is read-only.
-Performance benchmarks describe local components.
-Local data and execution reports are excluded from Git.
-Production authentication and deployment are future work.
-
-The original Streamlit application remains available.
-
-
-
-### Self-Healing Cloud Lakehouse & Real-Time Data Intelligence Platform
-
+![Version](https://img.shields.io/badge/version-2.0.0-blue)
+![Tests](https://img.shields.io/badge/tests-143%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
-![Apache Kafka](https://img.shields.io/badge/Apache-Kafka-black)
-![Apache Spark](https://img.shields.io/badge/Apache-Spark-orange)
+![Spark](https://img.shields.io/badge/Apache-Spark-orange)
 ![Delta Lake](https://img.shields.io/badge/Delta-Lake-blue)
 ![Databricks](https://img.shields.io/badge/Cloud-Databricks-red)
-![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-red)
-![CI](https://github.com/Harshithakandukuri15/nexusdata-self-healing-lakehouse/actions/workflows/ci.yml/badge.svg)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
+![Vercel](https://img.shields.io/badge/Demo-Vercel-black)
 
-## Overview
+**Ingest. Detect. Isolate. Recover. Deliver trusted data.**
 
-NexusData is a hybrid data engineering platform that
-combines transaction event ingestion, distributed
-processing, transactional lakehouse storage, automated
-data quality checks, anomaly detection, controlled
-self-healing and cloud workflow monitoring.
+## Live Public Demonstration
 
-The project uses historical retail transaction replay
-to demonstrate realistic data engineering failure
-scenarios in a controlled environment.
+### [Launch NexusData Intelligence Platform](https://nexusdata-intelligence.vercel.app)
 
-## Key Capabilities
+Explore eight interactive dashboard modules presenting
+historical engineering results, business analytics,
+data quality, anomaly detection and controlled recovery.
 
-- Historical transaction event generation.
-- Kafka-based event ingestion.
-- PySpark Structured Streaming.
-- Bronze, Silver and Gold Delta Lake layers.
-- Data validation and quarantine.
-- Isolation Forest and robust statistical anomaly scoring.
-- Trusted source recovery and duplicate suppression.
-- Controlled Delta Lake recovery and version operations.
-- Databricks serverless cloud processing.
-- Automated cloud jobs.
-- Interactive eight-page monitoring dashboard.
-- Repeated performance benchmarks.
-- Automated testing and continuous integration.
+The public demonstration uses sanitized historical
+snapshots. It does not execute live cloud jobs.
 
-## Architecture
+![NexusData Overview](docs/screenshots/v2-public/01-overview.png)
+
+## Project Overview
+
+NexusData is an experimental data reliability platform
+combining distributed processing, transactional lakehouse
+storage, intelligent anomaly detection, automated data
+validation and controlled self-healing.
+
+The project demonstrates how data pipelines can detect,
+isolate and recover from supported data failures while
+preserving trusted analytical datasets.
+
+## Engineering Results
+
+| Metric | Verified result |
+|---|---:|
+| Historical events processed | 10,600 |
+| Trusted transactions | 10,000 |
+| Injected faulty or duplicate events | 600 |
+| Detected incident groups | 6 |
+| Supported repairs | 500 |
+| Duplicate suppressions | 100 |
+| Unresolved recovery records | 0 |
+| Gold analytics tables | 7 |
+| Cloud workflow execution | SUCCESS |
+| Recorded cloud execution duration | 158.6 seconds |
+| Pipeline regression tests | 113 |
+| FastAPI tests | 18 |
+| Playwright browser tests | 12 |
+| Total tests passed | 143 |
+
+Results originate from controlled project experiments.
+The final regression suite excluded 34 external
+integration tests.
+
+## System Architecture
 
 ```mermaid
-flowchart LR
-    A["Retail Dataset"] --> B["Event Generation"]
-    B --> C["Kafka"]
-    C --> D["PySpark"]
-    D --> E["Delta Lake"]
-    E --> F["Quality and AI"]
-    F --> G["Controlled Recovery"]
-    E --> H["Business Analytics"]
-    G --> I["Monitoring Dashboard"]
-    H --> I
-    B --> J["Cloud File Replay"]
-    J --> K["Databricks Jobs"]
-    K --> I
+flowchart TD
+    A[Historical Retail Dataset] --> B[Event Generation]
+    B --> C[Apache Kafka]
+    C --> D[PySpark Structured Streaming]
+    D --> E[Bronze Delta Lake]
+    E --> F[Data Quality Validation]
+    F --> G[Silver Delta Lake]
+    F --> H[Quarantine]
+    H --> I[Controlled Recovery Sandbox]
+    G --> J[Gold Analytics]
+    B --> K[Historical Cloud File Upload]
+    K --> L[Databricks Serverless Pipeline]
+    L --> M[Cloud Execution Evidence]
+    J --> N[Local Reports]
+    I --> N
+    M --> N
+    N --> O[FastAPI Backend]
+    O --> P[React Dashboard]
+    O --> Q[Sanitized Historical Snapshots]
+    Q --> R[Vercel Public Demonstration]
 ```
 
-See the [Detailed Architecture](docs/architecture.md).
+## Dashboard Showcase
 
-## Verified Results
+### 1. Operations Overview
 
-The controlled replay processes 10,600 events,
-including 600 deliberately injected faulty or duplicate
-events.
+Platform metrics and engineering results.
 
-The pipeline demonstrates 10,000 clean transactions,
-500 supported repairs and 100 duplicate suppressions.
+![Overview](docs/screenshots/v2-public/01-overview.png)
 
-See [Measured Project Results](docs/final_results.md)
-for actual recovery latency, benchmark measurements,
-cloud task results and automated test counts.
+### 2. Business Intelligence
 
-## Dashboard
+Historical revenue, transaction and product analytics.
 
-The NexusData Control Center contains:
+![Business](docs/screenshots/v2-public/02-business.png)
 
-1. Platform Overview
-2. Business Intelligence
-3. Data Quality
-4. AI Anomaly Intelligence
-5. Self-Healing
-6. Cloud Operations
-7. Performance
-8. System Reports
+### 3. Data Quality
 
-Run after generating the required data and reports:
+Validation results and anonymized incident evidence.
 
-```powershell
-python -m streamlit run dashboard/app.py
-```
+![Quality](docs/screenshots/v2-public/03-quality.png)
 
-Open http://localhost:8501.
+### 4. AI Intelligence
+
+Isolation Forest and robust statistical anomaly analysis.
+
+![AI](docs/screenshots/v2-public/04-ai-intelligence.png)
+
+### 5. Self-Healing
+
+Historical recovery replay and selected audit evidence.
+
+![Recovery](docs/screenshots/v2-public/05-self-healing.png)
+
+### 6. Cloud Operations
+
+Stored Databricks workflow execution results.
+
+![Cloud](docs/screenshots/v2-public/06-cloud.png)
+
+### 7. Performance Lab
+
+Local component benchmarks and throughput measurements.
+
+![Performance](docs/screenshots/v2-public/07-performance.png)
+
+### 8. System Reports
+
+Inspectable sanitized engineering reports.
+
+![Reports](docs/screenshots/v2-public/08-system-reports.png)
 
 ## Technology Stack
 
-Python, SQL, Kafka, Docker, PySpark, Delta Lake,
-Scikit-learn, Databricks, Streamlit, Plotly,
-Pytest and GitHub Actions.
-
-See [Technology Stack](docs/technology_stack.md).
+| Layer | Technologies |
+|---|---|
+| Programming | Python, SQL, TypeScript |
+| Streaming | Apache Kafka |
+| Distributed processing | PySpark |
+| Transactional storage | Delta Lake |
+| Cloud computing | Databricks Serverless |
+| Machine learning | Scikit-learn |
+| Backend | FastAPI |
+| Frontend | React, Vite, Recharts |
+| Containers | Docker |
+| Testing | Pytest, Playwright |
+| CI | GitHub Actions |
+| Public demonstration | Vercel |
 
 ## Repository Structure
 
 ```text
 nexusdata-self-healing-lakehouse/
+    backend/
+    frontend/
     config/
     dashboard/
     data/
@@ -185,13 +166,6 @@ nexusdata-self-healing-lakehouse/
     infrastructure/
     scripts/
     src/
-        ingestion/
-        processing/
-        lakehouse/
-        quality/
-        recovery/
-        monitoring/
-        benchmarking/
     tests/
     outputs/
     .github/workflows/
@@ -199,42 +173,54 @@ nexusdata-self-healing-lakehouse/
     README.md
 ```
 
-Generated datasets and reports are not committed.
+Generated datasets and original execution reports
+are excluded from Git.
 
-## Getting Started
+## Run Locally
 
-See [Installation and Execution](docs/installation_and_execution.md)
-for environment setup and pipeline prerequisites.
-
-## Cloud Deployment
-
-The Databricks implementation uses uploaded historical
-files, managed Delta tables and automated serverless
-processing.
-
-See [Cloud Deployment](docs/phase_08_cloud_deployment.md).
-
-## Testing
+Complete the environment setup and generate the
+required data and reports before starting the application.
 
 ```powershell
-python -m pytest -m "not integration" -q
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+cd frontend
+npm.cmd ci
+cd ..
+.\scripts\start_nexusdata_v2.ps1
 ```
 
-GitHub Actions runs the non-integration test suite.
+- Local dashboard: http://127.0.0.1:5173
+- FastAPI documentation: http://127.0.0.1:8000/docs
 
-## Documentation
+## Technical Documentation
 
 - [Architecture](docs/architecture.md)
-- [Technology Stack](docs/technology_stack.md)
-- [Verified Results](docs/final_results.md)
-- [Installation Guide](docs/installation_and_execution.md)
-- [Demonstration Guide](docs/demo_guide.md)
-- [Delta Lakehouse](docs/phase_05_delta_lakehouse.md)
-- [Quality Engineering](docs/phase_06_quality_intelligence.md)
-- [Self-Healing](docs/phase_07_self_healing.md)
-- [Cloud Deployment](docs/phase_08_cloud_deployment.md)
-- [Monitoring Dashboard](docs/phase_09_monitoring_dashboard.md)
+- [Demo Guide](docs/demo_guide.md)
 - [Development History](docs/development_history.md)
+- [Final Results](docs/final_results.md)
+- [Installation And Execution](docs/installation_and_execution.md)
+- [Phase 02 Dataset Engineering](docs/phase_02_dataset_engineering.md)
+- [Phase 03 Kafka Ingestion](docs/phase_03_kafka_ingestion.md)
+- [Phase 04 Spark Processing](docs/phase_04_spark_processing.md)
+- [Phase 05 Delta Lakehouse](docs/phase_05_delta_lakehouse.md)
+- [Phase 06 Quality Intelligence](docs/phase_06_quality_intelligence.md)
+- [Phase 07 Self Healing](docs/phase_07_self_healing.md)
+- [Phase 08 Cloud Deployment](docs/phase_08_cloud_deployment.md)
+- [Phase 09 Monitoring Dashboard](docs/phase_09_monitoring_dashboard.md)
+- [Phase 11 Fastapi Backend](docs/phase_11_fastapi_backend.md)
+- [Phase 12 React Frontend](docs/phase_12_react_frontend.md)
+- [Phase 13 Dashboard Modules](docs/phase_13_dashboard_modules.md)
+- [Phase 14 Integration Testing](docs/phase_14_integration_testing.md)
+- [Release V2](docs/release_v2.md)
+- [Technology Stack](docs/technology_stack.md)
+
+- [Public Demonstration](docs/public_demo.md)
+
+## Releases
+
+- [v2.0.0 - Intelligence Platform](https://github.com/Harshithakandukuri15/nexusdata-self-healing-lakehouse/releases/tag/v2.0.0)
+- [v1.0.0 - Self-Healing Cloud Lakehouse](https://github.com/Harshithakandukuri15/nexusdata-self-healing-lakehouse/releases/tag/v1.0.0)
 
 ## Dataset Attribution
 
@@ -243,21 +229,18 @@ UCI Machine Learning Repository.
 
 https://archive.ics.uci.edu/dataset/502/online+retail+ii
 
-Dataset license: Creative Commons Attribution 4.0.
+License: Creative Commons Attribution 4.0.
 
 ## Limitations
 
-This is a portfolio and experimental engineering
-platform, not a production commercial service.
-
-The cloud implementation uses file-based historical
-replay rather than continuous local Kafka connectivity.
-
-Anomaly evaluation uses synthetic examples.
-Recovery is restricted to supported faults and
-isolated sandbox experiments.
-
-Performance results are environment-specific.
+- Experimental portfolio platform, not a production service.
+- Cloud processing uses historical file-based replay.
+- Anomaly evaluation uses synthetic examples.
+- Recovery is restricted to supported faults and isolated experiments.
+- Benchmarks measure local components, not distributed end-to-end throughput.
+- The public demonstration contains sanitized historical snapshots.
+- Some report fields are intentionally excluded or redacted.
+- Production authentication and a live public backend remain future work.
 
 ## Author
 
@@ -266,3 +249,5 @@ Performance results are environment-specific.
 Master's in Data Engineering and Artificial Intelligence
 
 ESILV, Paris, France
+
+[GitHub Profile](https://github.com/Harshithakandukuri15)
